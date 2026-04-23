@@ -1,13 +1,150 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zombie Nightmare</title>
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-    <h1>Entendiendo ramas </h1>
-    <h2>Segundo cambio</h2>
-    <h3>Tercer cambio</h3>
+<body class="bg-black text-white font-sans">
+
+  <!-- Fondo principal -->
+  <section class="relative min-h-screen overflow-hidden">
+    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80')] bg-cover bg-center opacity-20"></div>
+    <div class="absolute inset-0 bg-gradient-to-b from-black/80 via-red-950/50 to-black"></div>
+
+    <!-- Navbar -->
+    <header class="relative z-10 flex items-center justify-between px-8 py-6 border-b border-red-900/40">
+      <h1 class="text-3xl font-extrabold tracking-[0.3em] text-red-600 uppercase">Zombie Nightmare</h1>
+      <nav class="hidden md:flex gap-8 text-sm uppercase tracking-widest text-gray-300">
+        <a href="#" class="hover:text-red-500 transition">Inicio</a>
+        <a href="#" class="hover:text-red-500 transition">Historia</a>
+        <a href="#" class="hover:text-red-500 transition">Modos</a>
+        <a href="#" class="hover:text-red-500 transition">Descargar</a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <div class="relative z-10 flex min-h-[85vh] items-center px-8 md:px-16">
+      <div class="max-w-3xl">
+        <p class="mb-4 text-red-500 uppercase tracking-[0.4em] text-sm">Sobrevive a la oscuridad</p>
+        <h2 class="text-5xl md:text-7xl font-black leading-tight uppercase">
+          El apocalipsis <span class="text-red-600">ha comenzado</span>
+        </h2>
+        <p class="mt-6 max-w-2xl text-lg text-gray-300 leading-relaxed">
+          Explora una ciudad abandonada, enfrenta hordas de muertos vivientes y descubre
+          el origen de la infección antes de que la noche te consuma.
+        </p>
+
+        <div class="mt-8 flex flex-wrap gap-4">
+          <button class="bg-red-700 hover:bg-red-800 px-8 py-4 rounded-xl font-bold uppercase tracking-wider shadow-[0_0_30px_rgba(185,28,28,0.6)] transition">
+            Jugar ahora
+          </button>
+          <button class="border border-gray-500 hover:border-red-500 hover:text-red-500 px-8 py-4 rounded-xl font-bold uppercase tracking-wider transition">
+            Ver trailer
+          </button>
+        </div>
+
+        <div class="mt-10 flex gap-8 text-sm text-gray-400">
+          <div>
+            <p class="text-2xl font-bold text-white">+300</p>
+            <span>Zombies por nivel</span>
+          </div>
+          <div>
+            <p class="text-2xl font-bold text-white">4</p>
+            <span>Modos de juego</span>
+          </div>
+          <div>
+            <p class="text-2xl font-bold text-white">∞</p>
+            <span>Terror nocturno</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de modos -->
+  <section class="px-8 md:px-16 py-20 bg-gradient-to-b from-black to-zinc-950">
+    <div class="max-w-7xl mx-auto">
+      <div class="mb-12">
+        <p class="text-red-500 uppercase tracking-[0.3em] text-sm mb-3">Modos de juego</p>
+        <h3 class="text-4xl md:text-5xl font-black uppercase">Enfrenta tus peores pesadillas</h3>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-zinc-900/80 border border-red-900/30 rounded-2xl p-8 hover:scale-105 transition duration-300 shadow-lg">
+          <h4 class="text-2xl font-bold text-red-500 mb-4 uppercase">Supervivencia</h4>
+          <p class="text-gray-300 leading-relaxed">
+            Resiste oleadas interminables de infectados mientras administras munición,
+            salud y refugio.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/80 border border-red-900/30 rounded-2xl p-8 hover:scale-105 transition duration-300 shadow-lg">
+          <h4 class="text-2xl font-bold text-red-500 mb-4 uppercase">Historia</h4>
+          <p class="text-gray-300 leading-relaxed">
+            Descubre el origen del virus en una campaña llena de laboratorios ocultos,
+            ciudades en ruinas y secretos militares.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/80 border border-red-900/30 rounded-2xl p-8 hover:scale-105 transition duration-300 shadow-lg">
+          <h4 class="text-2xl font-bold text-red-500 mb-4 uppercase">Multijugador</h4>
+          <p class="text-gray-300 leading-relaxed">
+            Forma equipo con otros sobrevivientes o enfréntalos en escenarios caóticos
+            llenos de muerte y desesperación.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección visual -->
+  <section class="px-8 md:px-16 py-20 bg-black">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <p class="text-red-500 uppercase tracking-[0.3em] text-sm mb-3">Mundo devastado</p>
+        <h3 class="text-4xl md:text-5xl font-black uppercase leading-tight">
+          Cada rincón es una <span class="text-red-600">trampa mortal</span>
+        </h3>
+        <p class="mt-6 text-gray-300 text-lg leading-relaxed">
+          Camina entre hospitales abandonados, estaciones de metro infestadas y callejones
+          cubiertos de sangre. La ciudad está viva... pero no como antes.
+        </p>
+
+        <ul class="mt-8 space-y-4 text-gray-300">
+          <li class="border-l-4 border-red-600 pl-4">Ambientes oscuros e inmersivos</li>
+          <li class="border-l-4 border-red-600 pl-4">Efectos cinematográficos de terror</li>
+          <li class="border-l-4 border-red-600 pl-4">Enemigos mutantes impredecibles</li>
+        </ul>
+      </div>
+
+      <div class="relative">
+        <div class="absolute -inset-2 bg-red-800/20 blur-2xl rounded-3xl"></div>
+        <img
+          src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&fit=crop&w=1200&q=80"
+          alt="Escenario zombie"
+          class="relative rounded-3xl border border-red-900/40 shadow-2xl object-cover w-full h-[500px]"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA final -->
+  <section class="px-8 md:px-16 py-20 bg-gradient-to-t from-red-950/40 to-black">
+    <div class="max-w-4xl mx-auto text-center">
+      <p class="text-red-500 uppercase tracking-[0.4em] text-sm mb-4">¿Estás listo?</p>
+      <h3 class="text-4xl md:text-6xl font-black uppercase leading-tight">
+        La noche te observa
+      </h3>
+      <p class="mt-6 text-gray-300 text-lg leading-relaxed">
+        Solo los más fuertes sobrevivirán. Descarga ahora y entra en el horror.
+      </p>
+      <button class="mt-8 bg-red-700 hover:bg-red-800 px-10 py-4 rounded-2xl font-bold uppercase tracking-widest shadow-[0_0_35px_rgba(185,28,28,0.7)] transition">
+        Descargar juego
+      </button>
+    </div>
+  </section>
+
 </body>
 </html>
